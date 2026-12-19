@@ -16,6 +16,8 @@
 
 # gh-achievements — Setup Tool
 
+<p align="center"><b>Author:</b> <a href="https://github.com/im0xfay">0xFay</a> · Cyber Alpha Labs</p>
+
 Script untuk mengejar **GitHub Achievements** secara alami: setiap iterasi adalah
 pull request yang benar-benar di-merge dan menambah konten berguna ke repo (changelog
 + catatan), bukan file sampah.
